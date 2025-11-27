@@ -12,19 +12,19 @@
 
 # Completados
 
-- ~~En `SP_worldspawn()` de `g_spawn.c` se están fijando las cvars `knifefest` y `swords` a 0. Remover ya que por defecto están a 0 y esto las desactiva cada vez que se carga un mapa.~~
+- ~~[BUG] En `SP_worldspawn()` de `g_spawn.c` se están fijando las cvars `knifefest` y `swords` a 0. Remover ya que por defecto están a 0 y esto las desactiva cada vez que se carga un mapa.~~
 
 - ~~Hacer que el mensaje de las rachas aparezca en los logs del servidor.~~
 
-- ~~Evitar que el siguiente mapa esté vació luego de una votación, cambiar a dday2 por defecto.~~
+- ~~[BUG] Evitar que el siguiente mapa esté vació luego de una votación, cambiar a dday2 por defecto.~~
 
-- ~~Drop_Shot() no bota la granada viva pero sí una granada nueva.~~
+- ~~[BUG] Drop_Shot() no bota la granada viva pero sí una granada nueva.~~
 
 - ~~Hacer que se mueva la vista true sight cuando se dispara con infantería polaca~~
 
 - ~~Poner el score individual en el id de la vista de observer~~
 
-- ~~Revisar extra_anims para sacar animaciones del stance~~
+- ~~Revisar `extra_anims` para sacar animaciones del stance~~
 
 - ~~Agregar scoreboard para stream (modo observador)~~
 
@@ -32,38 +32,38 @@
 
 - ~~Permitir que se recoja la TNT y que se pueda botar tal como se hace con las granadas.~~
 
-- ~~`SelectRandomDDaySpawnPoint()` de `p_client.c` pareciera que está devolviendo NULL en algunas ocasiones y eso causa que el player aparezca en el punto del observador. Probar que ese bloque no devuelva NULL y pero que sólo devuelva si no es NULL.~~
+- ~~[BUG] `SelectRandomDDaySpawnPoint()` de `p_client.c` pareciera que está devolviendo NULL en algunas ocasiones y eso causa que el player aparezca en el punto del observador. Probar que ese bloque no devuelva NULL y pero que sólo devuelva si no es NULL.~~
 
-- ~~La cvar `knifefest` se resetea al cambiar de mapa, debiera persistir más tiempo, que se mantenga entre cambios de mapa.~~
+- ~~[BUG] La cvar `knifefest` se resetea al cambiar de mapa, debiera persistir más tiempo, que se mantenga entre cambios de mapa.~~
 
 - ~~Crear un nuevo punto de herida, dividiendo `LEG_WOUND` por la mitad y dejando la parte de arriba como herida de muslo `LEG_THIGH`. Ver `Damage_Loc()` en `g_combat.c`~~
 
-- ~~El scoreboard al finalizar el mapa se muestra separado cuando se cambia a las estadísticas (dos veces TAB). Se deberá verificar bien si se está en un estado en que el mapa haya terminado.~~
+- ~~[BUG] El scoreboard al finalizar el mapa se muestra separado cuando se cambia a las estadísticas (dos veces TAB). Se deberá verificar bien si se está en un estado en que el mapa haya terminado.~~
 
-- ~~La mira de los binoculares del oficial a veces se queda pegada si se intenta sacar muy rápido.~~
+- ~~[BUG] La mira de los binoculares del oficial a veces se queda pegada si se intenta sacar muy rápido.~~
 
 - ~~Revisar bolt de la snipa de los británicos, demora en pasar bala.~~
 
 - ~~Que las armas duren 60 segundos en el suelo después de morir el soldado~~
 
-- ~~Cuando se recoge una pipa alemana siendo de infantería alemán y luego se bota y recoge de nuevo el rifle normal, éste aparecerá con más balas de las que permite (5) y seguirá sumando cada vez que se recoge luego de botarla.~~
+- ~~[BUG] Cuando se recoge una pipa alemana siendo de infantería alemán y luego se bota y recoge de nuevo el rifle normal, éste aparecerá con más balas de las que permite (5) y seguirá sumando cada vez que se recoge luego de botarla.~~
 
-- ~~Si al jugador lo matan justo luego de encender una TNT y antes de lanzarla, al morir quedará una TNT nueva en el suelo y no la que ya se había encendido.~~
+- ~~[BUG] Si al jugador lo matan justo luego de encender una TNT y antes de lanzarla, al morir quedará una TNT nueva en el suelo y no la que ya se había encendido.~~
 
-- ~~Permitir que se caiga el arma nuevamente al recibir un disparo~~
+- ~~[BUG] Permitir que se caiga el arma nuevamente al recibir un disparo~~
 
 - ~~Al quemarse un soldado no debiera poder usar sus armas, botarlas y poner los puños solamente. EXISTE UNA FUNCION LLAMADA `Drop_Flamed()` pero está comentada como sin uso.~~
 
-- ~~A veces no se anuncia cuando un bot muere desangrado~~
+- ~~[BUG] A veces no se anuncia cuando un bot muere desangrado~~
 
-- ~~Revisar límites de los sacos, hay variables globales que no creo que se estén borrando al iniciar el mapa~~
+- ~~[BUG] Revisar límites de los sacos, hay variables globales que no creo que se estén borrando al iniciar el mapa~~
 
-- ~~Hacer que "sv listplayers" use el mismo índice que "rcon status": en q2pro se usa campo "number" de struct client_s al generar la lista.~~
+- ~~[BUG] Hacer que "sv listplayers" use el mismo índice que "rcon status": en q2pro se usa campo "number" de struct client_s al generar la lista.~~
 
 - ~~Agregar comando de servidor "sv timeleft" para enviar a todos los clientes el tiempo restante.~~
 
 - ~~Revisar que las LMG no se suban (en particular la japonesa y la británica)~~
 
-- ~~Pistolas propias no deben aparecer al usar `use pickup`.~~
+- ~~[BUG] Pistolas propias no deben aparecer al usar `use pickup`.~~
 
-- ~~Team italiano se queda sin armas, salvo la Mauser98ks (la misma pipa nazi)~~
+- ~~[BUG] Team italiano se queda sin armas, salvo la Mauser98ks (la misma pipa nazi)~~
