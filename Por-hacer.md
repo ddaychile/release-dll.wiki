@@ -4,7 +4,7 @@
 
 - El airstrike es muy lento desde que aparece el avión y permite que se pueda escapar sin mayores problemas. Se propone aumentar la velocidad del avión y la caída de las bombas.
 
-- Enviar comando para sacar screenshots o iniciar demo a los players que tienen seteado la variable "uf".
+- Enviar comando para sacar screenshots o iniciar demo a los players que tienen seteado la variable `uf`.
 
 - Al morir el soldado debería botar también todos sus cuchillos, si lleva más de 2.
 
