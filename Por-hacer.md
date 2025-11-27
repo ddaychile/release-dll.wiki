@@ -8,11 +8,11 @@
 
 - Al morir el soldado debería botar también todos sus cuchillos, si lleva más de 2.
 
-- [BUG] No se considera el ángulo dado en el mapa al hacer respawn a un jugador. Debería cambiarse la vista a la designada por el creador del mapa. El valor que proviene del mapa se encuentra en ent->s.angles pero por lo general viene en grados sexagesimales, habría que convertirlo al menos a coordenadas (x,y). Pero se debe descifrar cómo se puede cambiar la vista del usuario desde el código.
+- [BUG] No se considera el ángulo dado en el mapa al hacer respawn a un jugador. Debería cambiarse la vista a la designada por el creador del mapa. El valor que proviene del mapa se encuentra en `ent->s.angles` pero por lo general viene en grados sexagesimales, habría que convertirlo al menos a coordenadas (x,y). Pero se debe descifrar cómo se puede cambiar la vista del usuario desde el código.
 
 # Completados
 
-- ~~En SP_worldspawn() de g_spawn.c se están fijando las cvars knifefest y swords a 0. Remover ya que por defecto están a 0 y esto las desactiva cada vez que se carga un mapa.~~
+- ~~En `SP_worldspawn()` de `g_spawn.c` se están fijando las cvars `knifefest` y `swords` a 0. Remover ya que por defecto están a 0 y esto las desactiva cada vez que se carga un mapa.~~
 
 - ~~Hacer que el mensaje de las rachas aparezca en los logs del servidor.~~
 
@@ -32,11 +32,11 @@
 
 - ~~Permitir que se recoja la TNT y que se pueda botar tal como se hace con las granadas.~~
 
-- ~~SelectRandomDDaySpawnPoint() of p_client.c pareciera que está devolviendo NULL en algunas ocasiones y eso causa que el player aparezca en el punto del observador. Probar que ese bloque no devuelva NULL y pero que sólo devuelva si no es NULL.~~
+- ~~`SelectRandomDDaySpawnPoint()` de `p_client.c` pareciera que está devolviendo NULL en algunas ocasiones y eso causa que el player aparezca en el punto del observador. Probar que ese bloque no devuelva NULL y pero que sólo devuelva si no es NULL.~~
 
-- ~~La cvar knifefest se resetea al cambiar de mapa, debiera persistir más tiempo, que se mantenga entre cambios de mapa.~~
+- ~~La cvar `knifefest` se resetea al cambiar de mapa, debiera persistir más tiempo, que se mantenga entre cambios de mapa.~~
 
-- ~~Crear un nuevo punto de herida, dividiendo LEG_WOUND por la mitad y dejando la parte de arriba como herida de muslo LEG_THIGH. Ver Damage_Loc() en g_combat.c~~
+- ~~Crear un nuevo punto de herida, dividiendo `LEG_WOUND` por la mitad y dejando la parte de arriba como herida de muslo `LEG_THIGH`. Ver `Damage_Loc()` en `g_combat.c`~~
 
 - ~~El scoreboard al finalizar el mapa se muestra separado cuando se cambia a las estadísticas (dos veces TAB). Se deberá verificar bien si se está en un estado en que el mapa haya terminado.~~
 
@@ -52,7 +52,7 @@
 
 - ~~Permitir que se caiga el arma nuevamente al recibir un disparo~~
 
-- ~~Al quemarse un soldado no debiera poder usar sus armas, botarlas y poner los puños solamente. EXISTE UNA FUNCION LLAMADA Drop_Flamed() pero está comentada como sin uso.~~
+- ~~Al quemarse un soldado no debiera poder usar sus armas, botarlas y poner los puños solamente. EXISTE UNA FUNCION LLAMADA `Drop_Flamed()` pero está comentada como sin uso.~~
 
 - ~~A veces no se anuncia cuando un bot muere desangrado~~
 
@@ -64,6 +64,6 @@
 
 - ~~Revisar que las LMG no se suban (en particular la japonesa y la británica)~~
 
-- ~~Pistolas propias no deben aparecer al usar "use pickup".~~
+- ~~Pistolas propias no deben aparecer al usar `use pickup`.~~
 
-- ~~Team italiano se queda sin armas, salvo la Mauser86ks (la misma pipa nazi)~~
+- ~~Team italiano se queda sin armas, salvo la Mauser98ks (la misma pipa nazi)~~
