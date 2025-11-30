@@ -1,6 +1,10 @@
 # Cosas por hacer y bugs encontrados
 
+- [BUG] Mapa `soviet7` no tiene bots axis.
+
 - [BUG] Cuando quedas sangrando te puedes quedar quieto y no te morirás nunca. Pero se puede evitar y seguir moviéndose pulsando rápidamente la tecla W. Si se mezcla con saltos, eso permite seguir avanzando como si nada. Revisar cómo se calcula el movimiento `ent->client->movement` ya que si se pulsan rápido los botones de movimiento éste no marca como que se está moviendo el jugador, lo que hace que no se siga desangrando. Se propone cambiar el sangrado para que no se pueda detener mientras se queda quieto, pero se reduce su daño y se aumenta el tiempo en que se descuenta vida.
+
+- Verificar la función `WeightPlayer()` si se ejecuta siempre o sólo cuando se recoge un arma. Sería ideal que si el soldado bota todas sus armas quede más liviano y se mueva más rápido. Esto significa que la clase no determina su peso si no que la cantidad y el tipo de armas que lleva.
 
 - El airstrike es muy lento desde que aparece el avión y permite que se pueda escapar sin mayores problemas. Se propone aumentar la velocidad del avión y la caída de las bombas.
 
