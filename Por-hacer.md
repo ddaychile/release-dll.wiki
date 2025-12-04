@@ -1,5 +1,7 @@
 # Cosas por hacer y bugs encontrados
 
+- Reducir el sangrado reponiendo el bug que impedía que se contara el daño en el estómago en `ClientThink()` de `p_client.c`.
+
 - [BUG] Mapa `soviet7` no tiene bots axis.
 
 - [BUG] Cuando quedas sangrando te puedes quedar quieto y no te morirás nunca. Pero se puede evitar y seguir moviéndose pulsando rápidamente la tecla W. Si se mezcla con saltos, eso permite seguir avanzando como si nada. Revisar cómo se calcula el movimiento `ent->client->movement` ya que si se pulsan rápido los botones de movimiento éste no marca como que se está moviendo el jugador, lo que hace que no se siga desangrando. Se propone cambiar el sangrado para que no se pueda detener mientras se queda quieto, pero se reduce su daño y se aumenta el tiempo en que se descuenta vida.
