@@ -1,5 +1,7 @@
 # Cosas por hacer y bugs encontrados
 
+- Agregar sonido de quiebre de huesos cuando se reciba un disparo de rifle en el pie. Esto ayudará a que sea más notorio el daño provocado, tal cual como sucede con los headshots.
+
 - Reducir el sangrado reponiendo el bug que impedía que se contara el daño en el estómago en `ClientThink()` de `p_client.c`.
 
 - [BUG] Mapa `soviet7` no tiene bots axis.
