@@ -14,7 +14,11 @@
 
 # Completados
 
-- ~~El airstrike es muy lento desde que aparece el avión y permite que se pueda escapar sin mayores problemas. Se propone aumentar la velocidad del avión y la caída de las bombas. Se agregó con cvar "fast_knife", desactivada por defecto.~~
+- ~~[BUG] El cálculo de movimiento en `ent->client->movement` depende de que el jugador apriete las teclas. Se cambió por un método que revisa cada 0.1 segundos si la entidad del jugador ha cambiado de posición.~~
+
+- ~~[BUG] El airstrike se pierde si se mata al oficial. Se movieron las propiedades "arty_*" desde la estructura gclient_s a edict_t para evitar que se borren entre respawns.~~
+
+- ~~El airstrike es muy lento desde que aparece el avión y permite que se pueda escapar sin mayores problemas. Se propone aumentar la velocidad del avión y la caída de las bombas. Se agregó con cvar "fast_arty", desactivada por defecto.~~
 
 - ~~Reducir el sangrado reponiendo el bug que impedía que se contara el daño en el estómago en `ClientThink()` de `p_client.c`.~~
 
