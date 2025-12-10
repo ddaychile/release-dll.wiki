@@ -1,7 +1,5 @@
 # Cosas por hacer y bugs encontrados
 
-- [BUG] Restricción de airstrikes debiera ser por equipo y no por jugador.
-
 - [BUG] Al botar rifles que comparten municiones con otros (Mauser k98 y Mauser K98s por ejemplo), deberían dividirse los cartuchos de alguna forma para que al botar un rifle el otro no se quede sin cartuchos.
 
 - Agregar sonido de quiebre de huesos cuando se reciba un disparo de rifle en el pie. Esto ayudará a que sea más notorio el daño provocado, tal cual como sucede con los headshots.
@@ -17,6 +15,8 @@
 - [BUG] No se considera el ángulo dado en el mapa al hacer respawn a un jugador. Debería cambiarse la vista a la designada por el creador del mapa. El valor que proviene del mapa se encuentra en `ent->s.angles` pero por lo general viene en grados sexagesimales, habría que convertirlo al menos a coordenadas (x,y). Pero se debe descifrar cómo se puede cambiar la vista del usuario desde el código.
 
 # Completados
+
+- ~~[BUG] Restricción de airstrikes debiera ser por equipo y no por jugador.~~
 
 - ~~[BUG] El cálculo de movimiento en `ent->client->movement` depende de que el jugador apriete las teclas. Se cambió por un método que revisa cada 0.1 segundos si la entidad del jugador ha cambiado de posición.~~
 
