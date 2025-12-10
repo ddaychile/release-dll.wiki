@@ -1,5 +1,9 @@
 # Cosas por hacer y bugs encontrados
 
+- [BUG] Restricción de airstrikes debiera ser por equipo y no por jugador.
+
+- [BUG] Al botar rifles que comparten municiones con otros (Mauser k98 y Mauser K98s por ejemplo), deberían dividirse los cartuchos de alguna forma para que al botar un rifle el otro no se quede sin cartuchos.
+
 - Agregar sonido de quiebre de huesos cuando se reciba un disparo de rifle en el pie. Esto ayudará a que sea más notorio el daño provocado, tal cual como sucede con los headshots.
 
 - [BUG] Mapa `soviet7` no tiene bots axis.
