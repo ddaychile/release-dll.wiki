@@ -1,7 +1,5 @@
 # Cosas por hacer y bugs encontrados
 
-- [BUG] Limitar a 1 solo airstrike por equipo en un momento. Es decir que si un oficial pide uno, si hay otro oficial no podrá solicitar otro. Deberá setearse `arty_time_restrict` al solicitar el airstrike y no al lanzar el avión.
-
 - [BUG] Al botar rifles que comparten municiones con otros (Mauser k98 y Mauser K98s por ejemplo), deberían dividirse los cartuchos de alguna forma para que al botar un rifle el otro no se quede sin cartuchos.
 
 - Agregar sonido de quiebre de huesos cuando se reciba un disparo de rifle en el pie. Esto ayudará a que sea más notorio el daño provocado, tal cual como sucede con los headshots.
@@ -17,6 +15,8 @@
 - [BUG] No se considera el ángulo dado en el mapa al hacer respawn a un jugador. Debería cambiarse la vista a la designada por el creador del mapa. El valor que proviene del mapa se encuentra en `ent->s.angles` pero por lo general viene en grados sexagesimales, habría que convertirlo al menos a coordenadas (x,y). Pero se debe descifrar cómo se puede cambiar la vista del usuario desde el código.
 
 # Completados
+
+- ~~[BUG] Limitar a 1 solo airstrike por equipo en un momento. Es decir que si un oficial pide uno, si hay otro oficial no podrá solicitar otro. Deberá setearse `arty_time_restrict` al solicitar el airstrike y no al lanzar el avión.~~
 
 - ~~[BUG] Revisar la detección de movimiento para que no aparezca el tiro impreciso. Se separó la revisión de movimiento principal de la que comprueba la mira del sniper para que esta última sólo considere el uso de las teclas de movimiento.~~
 
