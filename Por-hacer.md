@@ -16,6 +16,8 @@
 
 # Completados
 
+- ~~[BUG] Se corrigió la comprobación asociada a la cvar `arty_max`, que se encontraba sin uso real en el código, por lo que se agregó a `TeamS_t` el parámetro `arty_num` para llevar la cuenta de los airstrikes solicitados.~~
+
 - ~~[BUG] Limitar a 1 solo airstrike por equipo en un momento. Es decir que si un oficial pide uno, si hay otro oficial no podrá solicitar otro. Deberá setearse `arty_time_restrict` al solicitar el airstrike y no al lanzar el avión.~~
 
 - ~~[BUG] Revisar la detección de movimiento para que no aparezca el tiro impreciso. Se separó la revisión de movimiento principal de la que comprueba la mira del sniper para que esta última sólo considere el uso de las teclas de movimiento.~~
