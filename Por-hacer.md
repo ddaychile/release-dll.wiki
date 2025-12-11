@@ -1,5 +1,7 @@
 # Cosas por hacer y bugs encontrados
 
+- [BUG] Limitar a 1 solo airstrike por equipo en un momento. Es decir que si un oficial pide uno, si hay otro oficial no podrá solicitar otro.
+
 - [BUG] Al botar rifles que comparten municiones con otros (Mauser k98 y Mauser K98s por ejemplo), deberían dividirse los cartuchos de alguna forma para que al botar un rifle el otro no se quede sin cartuchos.
 
 - Agregar sonido de quiebre de huesos cuando se reciba un disparo de rifle en el pie. Esto ayudará a que sea más notorio el daño provocado, tal cual como sucede con los headshots.
