@@ -1,6 +1,6 @@
 # Cosas por hacer y bugs encontrados
 
-- Subametralladora rusa PPsh41 tiene desvío al disparar con la mira puesta, se sugiere dejarlas derechas cuando al cvar `chile` está activada.
+- Subametralladora rusa PPsh41 tiene desvío al disparar con la mira puesta, se sugiere dejarlas derechas cuando la cvar `chile` está activada.
 
 - [BUG] Al botar rifles que comparten municiones con otros (Mauser k98 y Mauser K98s por ejemplo), deberían dividirse los cartuchos de alguna forma para que al botar un rifle el otro no se quede sin cartuchos.
 
@@ -17,6 +17,8 @@
 - [BUG] No se considera el ángulo dado en el mapa al hacer respawn a un jugador. Debería cambiarse la vista a la designada por el creador del mapa. El valor que proviene del mapa se encuentra en `ent->s.angles` pero por lo general viene en grados sexagesimales, habría que convertirlo al menos a coordenadas (x,y). Pero se debe descifrar cómo se puede cambiar la vista del usuario desde el código.
 
 # Completados
+
+- ~~Agregar cvar `arty_confirm` para introducir un tiempo de espera configurable antes que el oficial reciba la confirmación del airstrike. La idea es que si lo matan mientras espera, el airstrike se cancele.~~
 
 - ~~[BUG] Se corrigió la comprobación asociada a la cvar `arty_max`, que se encontraba sin uso real en el código, por lo que se agregó a `TeamS_t` el parámetro `arty_num` para llevar la cuenta de los airstrikes solicitados.~~
 
