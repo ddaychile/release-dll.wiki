@@ -1,5 +1,7 @@
 # Cosas por hacer y bugs encontrados
 
+- Subametralladora rusa PPsh41 tiene desvío al disparar con la mira puesta, se sugiere dejarlas derechas cuando al cvar `chile` está activada.
+
 - [BUG] Al botar rifles que comparten municiones con otros (Mauser k98 y Mauser K98s por ejemplo), deberían dividirse los cartuchos de alguna forma para que al botar un rifle el otro no se quede sin cartuchos.
 
 - Agregar sonido de quiebre de huesos cuando se reciba un disparo de rifle en el pie. Esto ayudará a que sea más notorio el daño provocado, tal cual como sucede con los headshots.
