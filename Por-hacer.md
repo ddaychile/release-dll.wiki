@@ -16,7 +16,7 @@
 
 # Completados
 
-- ~~Incrementa daño a 50 del Gewehr 43 usado por los italianos para darle un poco más de utilidad.~~
+- ~~Incrementa daño a 50 del Gewehr 43 italiano, M1 Garand y el SVT polaco para darle un poco más de utilidad.~~
 
 - ~~Subametralladora rusa PPsh41 tiene desvío al disparar con la mira puesta y la Beretta 38/42 italiana se levanta mucho, se sugiere dejarlas derechas cuando la cvar `chile` está activada.~~
 
