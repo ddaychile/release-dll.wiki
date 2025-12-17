@@ -2,8 +2,6 @@
 
 - [BUG] Al botar rifles que comparten municiones con otros (Mauser k98 y Mauser K98s por ejemplo), deberían dividirse los cartuchos de alguna forma para que al botar un rifle el otro no se quede sin cartuchos.
 
-- Agregar sonido de quiebre de huesos cuando se reciba un disparo de rifle en el pie. Esto ayudará a que sea más notorio el daño provocado, tal cual como sucede con los headshots.
-
 - [BUG] Mapa `soviet7` no tiene bots axis.
 
 - Verificar la función `WeightPlayer()` si se ejecuta siempre o sólo cuando se recoge un arma. Sería ideal que si el soldado bota todas sus armas quede más liviano y se mueva más rápido. Esto significa que la clase no determina su peso si no que la cantidad y el tipo de armas que lleva.
@@ -13,6 +11,8 @@
 - Al morir el soldado debería botar también todos sus cuchillos, si lleva más de 2.
 
 # Completados
+
+- ~~Agregar sonido de quiebre de huesos cuando se reciba un disparo de rifle en el pie. Esto ayudará a que sea más notorio el daño provocado, tal cual como sucede con los headshots. El nuevo sonido se ubicará en `misc/hitfeet.wav`.~~
 
 - ~~[BUG] No se considera el ángulo dado en el mapa al hacer respawn a un jugador. Debería cambiarse la vista a la designada por el creador del mapa. El valor que proviene del mapa se encuentra en `ent->s.angles` pero por lo general viene en grados sexagesimales, habría que convertirlo al menos a coordenadas (x,y). Pero se debe descifrar cómo se puede cambiar la vista del usuario desde el código. Al final resultó que la función `EndObserverMode()` no estaba utilizando los ángulos dados por el punto de spawn (tal como lo hacía en `PutClientInServer()` para moverlo al punto del limbo), por lo que se corrigió `Find_Mission_Start_Point()` para que copiara bien los ángulos y luego éstos se aplicaron a los `delta_angles` para cambiar la vista.~~
 
