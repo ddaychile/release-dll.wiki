@@ -12,9 +12,9 @@
 
 - Al morir el soldado debería botar también todos sus cuchillos, si lleva más de 2.
 
-- [BUG] No se considera el ángulo dado en el mapa al hacer respawn a un jugador. Debería cambiarse la vista a la designada por el creador del mapa. El valor que proviene del mapa se encuentra en `ent->s.angles` pero por lo general viene en grados sexagesimales, habría que convertirlo al menos a coordenadas (x,y). Pero se debe descifrar cómo se puede cambiar la vista del usuario desde el código.
-
 # Completados
+
+- ~~[BUG] No se considera el ángulo dado en el mapa al hacer respawn a un jugador. Debería cambiarse la vista a la designada por el creador del mapa. El valor que proviene del mapa se encuentra en `ent->s.angles` pero por lo general viene en grados sexagesimales, habría que convertirlo al menos a coordenadas (x,y). Pero se debe descifrar cómo se puede cambiar la vista del usuario desde el código. Al final resultó que la función `EndObserverMode()` no estaba utilizando los ángulos dados por el punto de spawn (tal como lo hacía en `PutClientInServer()` para moverlo al punto del limbo), por lo que se corrigió `Find_Mission_Start_Point()` para que copiara bien los ángulos y luego éstos se aplicaron a los `delta_angles` para cambiar la vista.~~
 
 - ~~Incrementa daño a 50 del Gewehr 43 italiano, M1 Garand y el SVT polaco para darle un poco más de utilidad.~~
 
