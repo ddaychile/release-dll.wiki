@@ -1,5 +1,9 @@
 # Cosas por hacer y bugs encontrados
 
+- Ver cómo se puede implementar un "modo duelo" que se aplique al iniciar la cuenta regresiva y que mueva al spawn a cualquiera que esté fuera y no les permita salir hasta que se inicie el duelo.
+
+- [BUG] En observador, cuando se sigue a un jugador, el sonido de disparo no se escucha pero sí el de la recarga.
+
 - [BUG] Al botar rifles que comparten municiones con otros (Mauser k98 y Mauser K98s por ejemplo), deberían dividirse los cartuchos de alguna forma para que al botar un rifle el otro no se quede sin cartuchos.
 
 - [BUG] Mapa `soviet7` no tiene bots axis.
