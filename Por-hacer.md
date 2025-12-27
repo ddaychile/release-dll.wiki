@@ -1,5 +1,7 @@
 # Cosas por hacer y bugs encontrados
 
+- Revisar lanzacohetes polaco que no deja lanzar en el aire, muestra un mensaje de advertencia.
+
 - Ver cómo se puede implementar un "modo duelo" que se aplique al iniciar la cuenta regresiva y que mueva al spawn a cualquiera que esté fuera y no les permita salir hasta que se inicie el duelo. Esto requiere que el mapa tenga zonas "spawn_protect", ya que se deberá bloquear el avance hasta que termine la cuenta regresiva. Si no hay zonas "spawn_protect", al terminar la cuenta regresiva moverá a todos a un punto de spawn aleatorio.
 
 - [BUG] En observador, cuando se sigue a un jugador, el sonido de disparo no se escucha pero sí el de la recarga.
