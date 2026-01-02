@@ -1,5 +1,7 @@
 # Cosas por hacer y bugs encontrados
 
+- En modo torneo, debiera mostrarse un mensaje centrado que indique este estado. También podría indicarse cómo marcarse "listo" para que se inicie la cuenta regresiva.
+
 - [BUG] En observador, cuando se sigue a un jugador, el sonido de disparo no se escucha pero sí el de la recarga.
 
 - [BUG] Al botar rifles que comparten municiones con otros (Mauser k98 y Mauser K98s por ejemplo), deberían dividirse los cartuchos de alguna forma para que al botar un rifle el otro no se quede sin cartuchos.
@@ -13,6 +15,8 @@
 - Al morir el soldado debería botar también todos sus cuchillos, si lleva más de 2.
 
 # Completados
+
+- ~~No mostrar la serverimg si no está definida la cvar.~~
 
 - ~~Ver cómo se puede implementar un "modo duelo" que se aplique al iniciar la cuenta regresiva y que mueva al spawn a cualquiera que esté fuera y no les permita salir hasta que se inicie el duelo. Esto requiere que el mapa tenga zonas "spawn_protect", ya que se deberá bloquear el avance hasta que termine la cuenta regresiva. Si no hay zonas "spawn_protect", al terminar la cuenta regresiva moverá a todos a un punto de spawn aleatorio.~~
 
