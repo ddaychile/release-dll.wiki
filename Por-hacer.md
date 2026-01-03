@@ -1,5 +1,7 @@
 # Cosas por hacer y bugs encontrados
 
+- [BUG] Parece que las restricciones de clases dadas en los mapas no se estarían reseteando al cambiar de mapa y quedan fijas hasta resetear el mapa.
+
 - En modo torneo, debiera mostrarse un mensaje centrado que indique este estado. También podría indicarse cómo marcarse "listo" para que se inicie la cuenta regresiva.
 
 - [BUG] En observador, cuando se sigue a un jugador, el sonido de disparo no se escucha pero sí el de la recarga.
