@@ -2,8 +2,6 @@
 
 - [BUG] En observador, cuando se sigue a un jugador, el sonido de disparo no se escucha pero sí el de la recarga.
 
-- [BUG] Al botar rifles que comparten municiones con otros (Mauser k98 y Mauser K98s por ejemplo), deberían dividirse los cartuchos de alguna forma para que al botar un rifle el otro no se quede sin cartuchos.
-
 - [BUG] Mapa `soviet7` no tiene bots axis.
 
 - Verificar la función `WeightPlayer()` si se ejecuta siempre o sólo cuando se recoge un arma. Sería ideal que si el soldado bota todas sus armas quede más liviano y se mueva más rápido. Esto significa que la clase no determina su peso si no que la cantidad y el tipo de armas que lleva.
@@ -13,6 +11,8 @@
 - Al morir el soldado debería botar también todos sus cuchillos, si lleva más de 2.
 
 # Completados
+
+- ~~[NOT-A-BUG] Al botar rifles que comparten municiones con otros (Mauser k98 y Mauser K98s por ejemplo), deberían dividirse los cartuchos de alguna forma para que al botar un rifle el otro no se quede sin cartuchos. SE DEBEN BOTAR CON `drop gun` PARA QUE NO BOTE LOS CARTUCHOS. El comando `drop weapon` BOTA CON TODOS LOS CARTUCHOS.~~
 
 - ~~[BUG] Parece que las restricciones de clases dadas en los mapas no se estarían reseteando al cambiar de mapa y quedan fijas hasta resetear el mapa.~~
 
