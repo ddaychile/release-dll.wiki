@@ -1,9 +1,5 @@
 # Cosas por hacer y bugs encontrados
 
-- [BUG] Parece que las restricciones de clases dadas en los mapas no se estarían reseteando al cambiar de mapa y quedan fijas hasta resetear el mapa.
-
-- En modo torneo, debiera mostrarse un mensaje centrado que indique este estado. También podría indicarse cómo marcarse "listo" para que se inicie la cuenta regresiva.
-
 - [BUG] En observador, cuando se sigue a un jugador, el sonido de disparo no se escucha pero sí el de la recarga.
 
 - [BUG] Al botar rifles que comparten municiones con otros (Mauser k98 y Mauser K98s por ejemplo), deberían dividirse los cartuchos de alguna forma para que al botar un rifle el otro no se quede sin cartuchos.
@@ -17,6 +13,10 @@
 - Al morir el soldado debería botar también todos sus cuchillos, si lleva más de 2.
 
 # Completados
+
+- ~~[BUG] Parece que las restricciones de clases dadas en los mapas no se estarían reseteando al cambiar de mapa y quedan fijas hasta resetear el mapa.~~
+
+- ~~En modo torneo, debiera mostrarse un mensaje centrado que indique este estado. También podría indicarse cómo marcarse "listo" para que se inicie la cuenta regresiva.~~
 
 - ~~No mostrar la serverimg si no está definida la cvar.~~
 
