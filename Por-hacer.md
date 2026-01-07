@@ -1,5 +1,9 @@
 # Cosas por hacer y bugs encontrados
 
+- [BUG] En modo torneo, al lanzar la cuenta regresiva, si un player es movido a un punto de spawn, debiera permitírsele mover si es que quedó dentro de una zona de spawn, pero si el mapa no tiene zonas de spawn, no debería moverse.
+
+- [BUG] El mensaje de pie sangrante puede aparecer 2 veces si un jugador recibe dos veces un disparo, el segundo mensaje no debiera salir o no debería aplicarse la disminución del daño ya que al menos tendría 15 de vida y un balazo más debería causar una muerte instantánea. El mensaje no debería salir si el jugador tiene menos de 15 de vida y fue golpeado en el mismo lugar con un rifle de cerrojo, ya que en la primera instancia esa sería la cantidad que quedaría el jugador si recibe un balazo en el pie con un rifle.
+
 - [BUG] En observador, cuando se sigue a un jugador, el sonido de disparo no se escucha pero sí el de la recarga.
 
 - [BUG] Mapa `soviet7` no tiene bots axis.
