@@ -6,9 +6,9 @@
 
 - Enviar comando para sacar screenshots o iniciar demo a los players que tienen seteado la variable `uf`.
 
-- Al morir el soldado debería botar también todos sus cuchillos, si lleva más de 2.
-
 # Completados
+
+- ~~Al morir el soldado debería botar también todos sus cuchillos, si lleva más de 2. Se agregó nueva cvar `knife_maxdrop` para controlar la cantidad de chuchillos a botar.~~
 
 - ~~[BUG] El mensaje de pie sangrante puede aparecer 2 veces si un jugador recibe dos veces un disparo, el segundo mensaje no debiera salir o no debería aplicarse la disminución del daño ya que al menos tendría 15 de vida y un balazo más debería causar una muerte instantánea. El mensaje no debería salir si el jugador tiene menos de 15 de vida y fue golpeado en el mismo lugar con un rifle de cerrojo, ya que en la primera instancia esa sería la cantidad que quedaría el jugador si recibe un balazo en el pie con un rifle.~~
 
