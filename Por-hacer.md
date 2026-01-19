@@ -1,5 +1,7 @@
 # Cosas por hacer y bugs encontrados
 
+- Mover código de temperatura de MG42 (en ClientEndServerFrame() de p_client.c) a la función think del arma y activarlo según una cvar.
+
 - [BUG] Mapa `soviet7` no tiene bots axis.
 
 - Verificar la función `WeightPlayer()` si se ejecuta siempre o sólo cuando se recoge un arma. Sería ideal que si el soldado bota todas sus armas quede más liviano y se mueva más rápido. Esto significa que la clase no determina su peso si no que la cantidad y el tipo de armas que lleva.
