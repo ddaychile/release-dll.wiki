@@ -1,5 +1,7 @@
 # Cosas por hacer y bugs encontrados
 
+- En el código existe el "Capture The Briefcase" (CTB), pero está implementado a medias y funciona sólo en modo "cooperativo" (poner coop 1 y deathmatch 0 y luego cambiar de mapa). Se propone extenderlo para que pueda ser jugado como nuevo modo, pero se deberán activar algunas funciones que no funcionan en modo cooperativo como el panel de puntajes. Además se deberá agregar un modelo del maletín ya que no existe uno. Los mapas debieran ser modificados con .ent para este modo, donde quedarán marcados las posiciones de las banderas y el maletín.
+
 - Mover código de temperatura de MG42 (en ClientEndServerFrame() de p_client.c) a la función think del arma y activarlo según una cvar.
 
 - [BUG] Mapa `soviet7` no tiene bots axis.
