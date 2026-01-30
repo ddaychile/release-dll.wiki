@@ -1,6 +1,6 @@
 # Cosas por hacer y bugs encontrados
 
-- Revisar si `sv killplayer` mata cuando se está en modo torneo a la espera del conteo. NO LO HACE. Se deberá permitir que esta muerte se ejecute a pesar del modo torneo y durante el modo freeze.
+- Agregar comandos de servidor que permitan modificar directamente los frags o puntos de un equipo.
 
 - Resetear los sacos al iniciar la cuenta regresiva. Se deberán eliminar los que se hayan puesto antes de iniciar y no quitar después de un freeze.
 
@@ -13,6 +13,8 @@
 - Enviar comando para sacar screenshots o iniciar demo a los players que tienen seteado la variable `uf`.
 
 # Completados
+
+- ~~Revisar si `sv killplayer` mata cuando se está en modo torneo a la espera del conteo. NO LO HACE. Se deberá permitir que esta muerte se ejecute a pesar del modo torneo y durante el modo freeze.~~
 
 - ~~Crear comando para servidor que permita congelar a los jugadores y que sólo pueda ser sacado luego de reiniciar la cuenta regresiva. Se llamará `sv freeze`.~~
 
