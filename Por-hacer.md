@@ -1,6 +1,8 @@
 # Cosas por hacer y bugs encontrados
 
-- En el código existe el "Capture The Briefcase" (CTB), pero está implementado a medias y funciona sólo en modo "cooperativo" (poner coop 1 y deathmatch 0 y luego cambiar de mapa). Se propone extenderlo para que pueda ser jugado como nuevo modo, pero se deberán activar algunas funciones que no funcionan en modo cooperativo como el panel de puntajes. Además se deberá agregar un modelo del maletín ya que no existe uno. Los mapas debieran ser modificados con .ent para este modo, donde quedarán marcados las posiciones de las banderas y el maletín.
+- Revisar si "sv killplayer" mata cuando se está en modo torneo a la espera del conteo. NO LO HACE. Se deberá permitir que esta muerte se ejecute a pesar del modo torneo y durante el modo freeze.
+
+- Resetear los sacos al iniciar la cuenta regresiva. Se deberán eliminar los que se hayan puesto antes de iniciar y no quitar después de un freeze.
 
 - Mover código de temperatura de MG42 (en ClientEndServerFrame() de p_client.c) a la función think del arma y activarlo según una cvar.
 
@@ -11,6 +13,14 @@
 - Enviar comando para sacar screenshots o iniciar demo a los players que tienen seteado la variable `uf`.
 
 # Completados
+
+- ~~Crear comando para servidor que permita congelar a los jugadores y que sólo pueda ser sacado luego de reiniciar la cuenta regresiva. Se llamará "sv freeze".~~
+
+- ~~Crear comando para servidor que permita detener un duelo, sv stopcount, sería como volverlos al modo antes de la cuenta, sin daño. Luego se reinicia como siempre con sv startcount 20. Se debe poner countdownTimeLimit a 0 para que deje de funcionar el daño.~~
+
+- ~~Usar STAT_TIMER2 en el hud para mostrar el tiempo restante en cualquier mapa, cuando queden menos de 100 segundos para finalizar. Actualmente se usa como "respawn timer" si propiedad level.obj_timer tiene un valor mayor que cero.~~
+
+- ~~En el código existe el "Capture The Briefcase" (CTB), pero está implementado a medias y funciona sólo en modo "cooperativo" (poner coop 1 y deathmatch 0 y luego cambiar de mapa). Se propone extenderlo para que pueda ser jugado como nuevo modo, pero se deberán activar algunas funciones que no funcionan en modo cooperativo como el panel de puntajes. Además se deberá agregar un modelo del maletín ya que no existe uno. Los mapas debieran ser modificados con .ent para este modo, donde quedarán marcados las posiciones de las banderas y el maletín.~~
 
 - ~~Al morir el soldado debería botar también todos sus cuchillos, si lleva más de 2. Se agregó nueva cvar `knife_maxdrop` para controlar la cantidad de chuchillos a botar.~~
 
