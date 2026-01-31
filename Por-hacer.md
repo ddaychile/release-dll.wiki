@@ -1,7 +1,5 @@
 # Cosas por hacer y bugs encontrados
 
-- Resetear los sacos al iniciar la cuenta regresiva. Se deberán eliminar los que se hayan puesto antes de iniciar y no quitar después de un freeze.
-
 - [BUG] Mapa `soviet7` no tiene bots axis.
 
 - Verificar la función `WeightPlayer()` si se ejecuta siempre o sólo cuando se recoge un arma. Sería ideal que si el soldado bota todas sus armas quede más liviano y se mueva más rápido. Esto significa que la clase no determina su peso si no que la cantidad y el tipo de armas que lleva.
@@ -9,6 +7,8 @@
 - Enviar comando para sacar screenshots o iniciar demo a los players que tienen seteado la variable `uf`.
 
 # Completados
+
+- ~~Resetear los sacos al iniciar la cuenta regresiva. Se deberán eliminar los que se hayan puesto antes de iniciar y no quitar después de un freeze.~~
 
 - ~~Agregar comandos de servidor que permitan modificar directamente los frags o puntos de un equipo. Se agregaron los comandos como `sv setkills <allied|axis> <value>` y `sv setpoints <allied|axis> <value>`.~~
 
