@@ -1,7 +1,5 @@
 # Cosas por hacer y bugs encontrados
 
-- Agregar comandos de servidor que permitan modificar directamente los frags o puntos de un equipo.
-
 - Resetear los sacos al iniciar la cuenta regresiva. Se deberán eliminar los que se hayan puesto antes de iniciar y no quitar después de un freeze.
 
 - [BUG] Mapa `soviet7` no tiene bots axis.
@@ -11,6 +9,8 @@
 - Enviar comando para sacar screenshots o iniciar demo a los players que tienen seteado la variable `uf`.
 
 # Completados
+
+- ~~Agregar comandos de servidor que permitan modificar directamente los frags o puntos de un equipo. Se agregaron los comandos como `sv setkills <allied|axis> <value>` y `sv setpoints <allied|axis> <value>`.~~
 
 - ~~Mover código de temperatura de MG42 (en ClientEndServerFrame() de p_client.c) a la función think del arma y activarlo según una cvar.~~
 
