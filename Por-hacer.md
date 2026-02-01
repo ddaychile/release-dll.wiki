@@ -1,8 +1,8 @@
 # Cosas por hacer y bugs encontrados
 
-- En inland1, el maletín puede desaparecer del mapa si es que el jugador que lo portaba es aplastado por el tren. No vuelve a hacer respawn.
+- En `inland1`, el maletín puede desaparecer del mapa si es que el jugador que lo portaba es aplastado por el tren. No vuelve a hacer respawn.
 
-- Hacer que las votaciones de dday sólo muestren mapas que tengan archivos .ctb si es que el modo CTB está activado.
+- Hacer que las votaciones de dday sólo muestren mapas que tengan archivos `.ctb` si es que el modo CTB está activado.
 
 - [BUG] Mapa `soviet7` no tiene bots axis.
 
