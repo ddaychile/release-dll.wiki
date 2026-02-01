@@ -1,5 +1,9 @@
 # Cosas por hacer y bugs encontrados
 
+- En inland1, el maletín puede desaparecer del mapa si es que el jugador que lo portaba es aplastado por el tren. No vuelve a hacer respawn.
+
+- Hacer que las votaciones de dday sólo muestren mapas que tengan archivos .ctb si es que el modo CTB está activado.
+
 - [BUG] Mapa `soviet7` no tiene bots axis.
 
 - Verificar la función `WeightPlayer()` si se ejecuta siempre o sólo cuando se recoge un arma. Sería ideal que si el soldado bota todas sus armas quede más liviano y se mueva más rápido. Esto significa que la clase no determina su peso si no que la cantidad y el tipo de armas que lleva.
