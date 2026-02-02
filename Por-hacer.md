@@ -2,8 +2,6 @@
 
 - [BUG] Al cambiar de posición el maletín, se puede ver cómo se desplaza rápidamente. Buscar una forma de ocultarlo antes de cambiarle la posición, para que no se vea el traslado.
 
-- [BUG] En modo CTB, al parecer algunas muertes explosivas (reventar barriles en invade6) hacen que el maletín desaparezca y a veces queda un modelo de soldado de pie. Es como un cuerpo pero queda en una posición de pie, ya que revienta con granadas.
-
 - [BUG] En `inland1`, el maletín puede desaparecer del mapa si es que el jugador que lo portaba es aplastado por el tren. No vuelve a hacer respawn.
 
 - [BUG] Mapa `soviet7` no tiene bots axis.
@@ -13,6 +11,8 @@
 - Enviar comando para sacar screenshots o iniciar demo a los players que tienen seteado la variable `uf`.
 
 # Completados
+
+- ~~[BUG] En modo CTB, al parecer algunas muertes explosivas (reventar barriles en invade6) hacen que el maletín desaparezca y a veces queda un modelo de soldado de pie. Es como un cuerpo pero queda en una posición de pie, ya que revienta con granadas.~~
 
 - ~~Hacer que las votaciones de dday sólo muestren mapas que tengan archivos `.ctb` si es que el modo CTB está activado.~~
 
