@@ -1,5 +1,9 @@
 # Cosas por hacer y bugs encontrados
 
+- [BUG] Al cambiar de posición el maletín, es puede ver cómo se desplaza rápidamente. Buscar una forma de ocultarlo antes de cambiarle la posición, para que no se vea el traslado.
+
+- [BUG] En modo CTB, al parecer algunas muertes explosivas (reventar barriles en invade6) hacen que el maletín desaparezca y a veces queda un modelo de soldado de pie. Es como un cuerpo pero queda en una posición de pie, ya que revienta con granadas.
+
 - [BUG] En `inland1`, el maletín puede desaparecer del mapa si es que el jugador que lo portaba es aplastado por el tren. No vuelve a hacer respawn.
 
 - [BUG] Mapa `soviet7` no tiene bots axis.
