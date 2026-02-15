@@ -1,7 +1,5 @@
 # Cosas por hacer y bugs encontrados
 
-- Agregar nuevo comando de servidor `sv nextmap` para cambiar al siguiente mapa del maplist cuando el servidor está usando la cvar `sv_maplist`.
-
 - [BUG] Mapa `soviet7` no tiene bots axis.
 
 - Verificar la función `WeightPlayer()` si se ejecuta siempre o sólo cuando se recoge un arma. Sería ideal que si el soldado bota todas sus armas quede más liviano y se mueva más rápido. Esto significa que la clase no determina su peso si no que la cantidad y el tipo de armas que lleva.
@@ -9,6 +7,8 @@
 - Enviar comando para sacar screenshots o iniciar demo a los players que tienen seteado la variable `uf`.
 
 # Completados
+
+- ~~Agregar nuevo comando de servidor `sv nextmap` para cambiar al siguiente mapa del maplist cuando el servidor está usando la cvar `sv_maplist`.~~
 
 - ~~[BUG] Al cambiar de posición el maletín, se puede ver cómo se desplaza rápidamente. Buscar una forma de ocultarlo antes de cambiarle la posición, para que no se vea el traslado.~~
 
