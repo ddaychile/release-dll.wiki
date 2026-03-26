@@ -1,5 +1,11 @@
 # Cosas por hacer y bugs encontrados
 
+- [BUG] A veces aparece el jugador sin arma en la vista principal, pero en el servidor el resto lo ve con una. No puede disparar ni cambiar a otra arma, salvo que lo maten.
+
+- [BUG] Detección AFK se activa cuando se está en modo CTB, puede que no se esté actualizando el cálculo de los ángulos y la posición cuando se está en modo cooperativo. Con afk_time en cero no sucede, lo que indica que la comprobación funciona pero no se está actualizando el ángulo de visión ni la detección de movimiento.
+
+- [Q2PRO] No carga la imagen de objetivos si el nombre contiene un punto, como por ejemplo el mapa "ch.doomtown".
+
 - [BUG] Mapa `soviet7` no tiene bots axis.
 
 - Verificar la función `WeightPlayer()` si se ejecuta siempre o sólo cuando se recoge un arma. Sería ideal que si el soldado bota todas sus armas quede más liviano y se mueva más rápido. Esto significa que la clase no determina su peso si no que la cantidad y el tipo de armas que lleva.
