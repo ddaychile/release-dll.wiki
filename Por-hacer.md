@@ -14,6 +14,14 @@
 
 # Completados
 
+- ~~Cuando un jugador muere en el agua, el cuerpo queda con de pie y no se anima una muerte.~~
+
+- ~~Bloquear el menu mientras se esta mostrando el MOTD.~~
+
+- ~~Verificar cvar "fov", no debería poder modificarse en el limbo.~~
+
+- ~~Drop_Flamed() debiera verificar la cantidad de cuchillos indicada por "knife_maxdrop"~~
+
 - ~~Agregar nuevo comando de servidor `sv nextmap` para cambiar al siguiente mapa del maplist cuando el servidor está usando la cvar `sv_maplist`.~~
 
 - ~~[BUG] Al cambiar de posición el maletín, se puede ver cómo se desplaza rápidamente. Buscar una forma de ocultarlo antes de cambiarle la posición, para que no se vea el traslado.~~
