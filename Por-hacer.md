@@ -2,8 +2,6 @@
 
 - [BUG] A veces aparece el jugador sin arma en la vista principal, pero en el servidor el resto lo ve con una. No puede disparar ni cambiar a otra arma, salvo que lo maten.
 
-- [BUG] Detección AFK se activa cuando se está en modo CTB, puede que no se esté actualizando el cálculo de los ángulos y la posición cuando se está en modo cooperativo. Con afk_time en cero no sucede, lo que indica que la comprobación funciona pero no se está actualizando el ángulo de visión ni la detección de movimiento.
-
 - Al recoger un arma que uno ya tiene, sólo restar la cantidad de cartuchos necesarios para llenar el inventario, el resto dejarlo en el arma botada.
 
 - [Q2PRO] No carga la imagen de objetivos si el nombre contiene un punto, como por ejemplo el mapa "ch.doomtown".
@@ -15,6 +13,8 @@
 - Enviar comando para sacar screenshots o iniciar demo a los players que tienen seteado la variable `uf`.
 
 # Completados
+
+- ~~[BUG] Detección AFK se activa cuando se está en modo CTB, puede que no se esté actualizando el cálculo de los ángulos y la posición cuando se está en modo cooperativo. Con afk_time en cero no sucede, lo que indica que la comprobación funciona pero no se está actualizando el ángulo de visión ni la detección de movimiento.~~
 
 - ~~Se deberá borrar cualquier entidad que esté ocupando espacio donde se regeneran los maletines CTB.~~
 
