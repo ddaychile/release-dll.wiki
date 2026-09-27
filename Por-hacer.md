@@ -1,5 +1,11 @@
 # Cosas por hacer y bugs encontrados
 
+- [BUG] Se pierde el seteo del comando id al volver a jugar luego de haber sido cambiado a observador debido a inactividad.
+
+- [BUG] Cuando muere un jugador por un airstrike, el cuerpo debería reventar y no salir volando.
+
+- [BUG] Cuando se bota un arma del mismo tipo que la que tiene descargada un jugador, al cambiar de armas volverá a tomar la cantidad de rondas que tenía la que se botó al suelo.
+
 - [BUG] A veces aparece el jugador sin arma en la vista principal, pero en el servidor el resto lo ve con una. No puede disparar ni cambiar a otra arma, salvo que lo maten.
 
 - Al recoger un arma que uno ya tiene, sólo restar la cantidad de cartuchos necesarios para llenar el inventario, el resto dejarlo en el arma botada.
